@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+instance
+**/__pycache__
+*.sqlite3*
+.env*
+*.local.json
+*.export.json
+tests

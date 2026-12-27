@@ -1,0 +1,15 @@
+{
+  "statuses": {
+    "Project": ["Unverified", "Active", "At risk", "Blocked", "Paused", "Complete"],
+    "Agent": ["Unverified", "Available", "Assigned", "Offline"],
+    "Goal": ["Proposed", "Active", "Blocked", "Done"],
+    "Dependency": ["Open", "Blocked", "Resolved"],
+    "Work": ["Proposed", "Ready", "In progress", "Blocked", "Done"],
+    "Change": ["Proposed", "In progress", "Ready for review", "Merged", "Closed"],
+    "Review": ["Open", "In review", "Changes requested", "Approved", "Closed"],
+    "Decision": ["Proposed", "Accepted", "Rejected", "Superseded"],
+    "Action": ["Proposed", "Ready", "In progress", "Blocked", "Done"]
+  },
+  "closed": ["Complete", "Done", "Resolved", "Merged", "Closed", "Approved", "Rejected", "Superseded", "Accepted"],
+  "priorities": ["High", "Normal", "Low"]
+}
