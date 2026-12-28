@@ -18,5 +18,5 @@ COPY dashboard.py schema.json ./
 COPY --from=build /app/dist ./dist
 ENV SKOGAI_DB=/data/dashboard.sqlite3 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 USER 10001:10001
-EXPOSE 8080
-CMD ["gunicorn", "--bind", "0.0.0.0:8080", "--workers", "1", "--threads", "4", "--access-logfile", "-", "dashboard:create_app()"]
+EXPOSE 3003
+CMD ["gunicorn", "--bind", "0.0.0.0:3003", "--workers", "1", "--threads", "4", "--access-logfile", "-", "dashboard:create_app()"]

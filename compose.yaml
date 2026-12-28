@@ -2,7 +2,7 @@ services:
   dashboard:
     build: .
     ports:
-      - "127.0.0.1:${DASHBOARD_PORT:-8080}:8080"
+      - "127.0.0.1:${DASHBOARD_PORT:-3003}:3003"
     environment:
       SKOGAI_ALLOWED_HOSTS: "${SKOGAI_ALLOWED_HOSTS:-localhost,127.0.0.1,::1}"
     volumes:
@@ -14,7 +14,7 @@ services:
     security_opt:
       - no-new-privileges:true
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz')"]
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3003/healthz')"]
       interval: 30s
       timeout: 5s
       retries: 3
